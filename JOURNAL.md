@@ -11,3 +11,12 @@ So as there was no Hot Swappable Switch footprint available on kicad so I downlo
 after that I routed the rows and columns and added labels onto then and this is how it looks <br><img width="1363" height="606" alt="Screenshot 2026-12-11 215726" src="https://github.com/user-attachments/assets/343b6b8d-8c1f-47fa-bfe9-b562e43f6170" />
  <br>
 
+## November 26  -   2.75 hour
+###  Adding the LEDS , Rotor Encoder and the MCU 
+
+So again the symbol and footprint of SK6812MINI-E wasn't there in kicad library so I downloaded it then I Started laying down then in a group of 15  <br><img width="905" height="343" alt="Screenshot 2026-12-11 232812" src="https://github.com/user-attachments/assets/3570f9b3-4595-4fc9-98f5-cfe6989f4553" />
+<br> then rmade the connections <br> <img width="1428" height="415" alt="Screenshot 2026-12-11 233116" src="https://github.com/user-attachments/assets/e4216317-7a5f-4026-b984-9777257e44a0" />
+<br> So in total there were 68 LEDS so we need 5 rows for this , So I made it and made all the required connection and this is how it looks <br> <img width="1432" height="808" alt="Screenshot 2026-12-11 233720" src="https://github.com/user-attachments/assets/dc174747-bc6e-4291-8a7c-fa7f3d532be3" /><br> then after that I added the MCU , rotor Encoder and the screen and made all the connections <br> <img width="1508" height="596" alt="Screenshot 2026-12-11 233820" src="https://github.com/user-attachments/assets/3d972523-d741-4a6e-8f1f-b33fc0609b70" />
+
+<br> and this is the final look <br><img width="955" height="620" alt="Screenshot 2026-12-11 234013" src="https://github.com/user-attachments/assets/1e09b4f1-acfc-4603-8b35-b12984e998f2" />
+<br>
