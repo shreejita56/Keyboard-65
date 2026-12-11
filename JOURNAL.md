@@ -1,5 +1,13 @@
 ## November 24  -   2.5 hour
 ###  Doing a bit of research about Keyboard design 
-i 
+ 
 So I started going a bit of research about Keyboard design then after that I finalized 65 % keyboard design layout with per switch led as what I wanted to build  . For the LEDs I choosed  SK6812 MINI-E  as these are meant for keyboard design<br><img width="832" height="472" alt="image" src="https://github.com/user-attachments/assets/6aaee922-3862-496d-9c1b-687c7cfead79" /><br> then for the micro controller I will be using Raspberry Pico as it is compatible with QMK firmware . So the keyboard will look a bit like this <br><img width="1252" height="682" alt="image" src="https://github.com/user-attachments/assets/763e7785-39c5-4e50-96e1-09959d4adb3f" /><br>
+
+## November 25  -   4.5 hour
+###  Making the keyboard Matrix 
+
+So as there was no Hot Swappable Switch footprint available on kicad so I downloaded and added it onto kicad then after for each switch I added diode so that we could prevent ghosting . then I finalized the keys layout after that I started laying the switch out on the schematics. column wise also I started naming  each switch according to there functionality . So one by one I made each column <br><img width="350" height="575" alt="Screenshot 2026-12-11 221052" src="https://github.com/user-attachments/assets/b2aa46e5-0f42-449d-bba7-856ecd67a616" />
+<br> <img width="842" height="632" alt="Screenshot 2026-12-11 221143" src="https://github.com/user-attachments/assets/2543640b-12a3-4192-b8a0-48d92c905a87" /><br> and then i finished it , while rechecking I saw few errors So I solved them and  this was the final look <br><img width="1255" height="590" alt="Screenshot 2026-12-11 221243" src="https://github.com/user-attachments/assets/24df6d3d-9b6c-43c2-b127-6420b6d637b6" /><br>
+after that I routed the rows and columns and added labels onto then and this is how it looks <br><img width="1363" height="606" alt="Screenshot 2026-12-11 215726" src="https://github.com/user-attachments/assets/343b6b8d-8c1f-47fa-bfe9-b562e43f6170" />
+ <br>
 
