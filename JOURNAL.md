@@ -82,5 +82,19 @@ So for the rest 40 leds that were left I started routing them row by row <br><im
 <br> and this is the final look after <br><img width="1275" height="597" alt="Screenshot 2026-12-12 221615" src="https://github.com/user-attachments/assets/d0062fee-f6db-46f6-88fc-8a31ad111f43" />
 <br>
 
+## November 30  -   2.75 hour
+###  Routing the MCU with every connection 
+
+So I start routing the columns onto the MCU . I made sure that the routs are clear and compact , so  that I could fit all the rout , So first I routed all the columns for this I had to made many changes onto the preexisting routs  <br><img width="877" height="652" alt="Screenshot 2026-12-12 225702" src="https://github.com/user-attachments/assets/6eaeb194-8827-4f2f-ab0e-1a56c38a69f6" />
+<br><img width="1100" height="651" alt="Screenshot 2026-12-12 225802" src="https://github.com/user-attachments/assets/02d9efa2-bf66-4471-9771-a197db4d863e" />
+<br><img width="1322" height="628" alt="Screenshot 2026-12-12 230103" src="https://github.com/user-attachments/assets/2de14977-9a13-4d71-a4fb-315c0616ab71" />
+<br> then after that I routed all the rows <br><img width="1471" height="700" alt="Screenshot 2026-12-12 230833" src="https://github.com/user-attachments/assets/a22c694b-0d62-47a3-a13e-ab1c593af0b9" />
+<br> and after that I routed the rotor encoder and the screen <br><img width="1478" height="711" alt="Screenshot 2026-12-12 230936" src="https://github.com/user-attachments/assets/6e71bc6a-7318-4cb7-ae92-370c4544f6b2" />
+<br> Post that I added fillzone for GND and 5V <br><img width="767" height="402" alt="Screenshot 2026-12-12 231458" src="https://github.com/user-attachments/assets/16cde172-b70f-4b80-b5e2-c9ffe02c8c7f" />
+<br><img width="1383" height="648" alt="Screenshot 2026-12-12 231112" src="https://github.com/user-attachments/assets/fc36d35b-e162-4fa3-8145-f1405d723274" />
+<br>
+
+
+
 
  <br><br>
