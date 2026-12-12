@@ -39,5 +39,27 @@ So one by one I started placing the LEDS underneath the switch's . The LEDs need
 <br> <img width="965" height="481" alt="Screenshot 2026-12-12 173244" src="https://github.com/user-attachments/assets/b659a7d2-dc81-4e2b-8731-5d2e814699b2" />
  <br> Now we will move forward to do the routing 
 
+## November 28  -   4.5 hour
+###  routed the diodes,rows and columns 
+
+So I started with routing all the diodes to the switch  <br><img width="412" height="683" alt="Screenshot 2026-12-12 201053" src="https://github.com/user-attachments/assets/eed73971-adb8-4b0a-9580-3ed0231c6ddd" />
+ <br> and I routed all the diodes and this is how it looks  <br> <img width="1405" height="455" alt="Screenshot 2026-12-12 201527" src="https://github.com/user-attachments/assets/fa0aa391-da60-471c-bac3-7cd522719d4b" />
+<br>
+then I started routing the rows one by one  <br> <img width="927" height="248" alt="Screenshot 2026-12-12 201844" src="https://github.com/user-attachments/assets/c683f282-4f2e-4c25-8aa9-c77aac46944a" />
+<br><img width="1331" height="612" alt="Screenshot 2026-12-12 203549" src="https://github.com/user-attachments/assets/b4660bdb-c8c8-4a75-a1a3-22f02917222c" />
+<br><img width="1401" height="691" alt="Screenshot 2026-12-12 203853" src="https://github.com/user-attachments/assets/e40074ea-a297-4648-a726-33ea2aecb0bc" />
+
+<br><img width="1413" height="357" alt="Screenshot 2026-12-12 204319" src="https://github.com/user-attachments/assets/0abb980a-45af-4778-85f1-be36bcf900c4" />
+<br>
+
+After this I started routing each of the columns and made sure that the routs are clean as there are more things to routs . So I routing the columns and I used the top layer for it and used via for connection  <br> <img width="507" height="751" alt="Screenshot 2026-12-12 204557" src="https://github.com/user-attachments/assets/53673524-69f2-46e3-95c8-3319df10999e" />
+<br> these are how it looked after i completed the 7 column and the 11 column <br> <img width="1450" height="785" alt="Screenshot 2026-12-12 204838" src="https://github.com/user-attachments/assets/42b8436f-b3ab-4783-83cd-43868f3698ec" />
+ <br><img width="1301" height="696" alt="Screenshot 2026-12-12 205401" src="https://github.com/user-attachments/assets/774f2f12-902b-4dae-888f-53ab7e95cfaa" />
+<br> Final Look <br> <img width="1401" height="466" alt="Screenshot 2026-12-12 205719" src="https://github.com/user-attachments/assets/1f128aeb-677c-4d29-8997-3238ee17c4ae" />
+<br>
+
+
+
+
 
  <br><br>
