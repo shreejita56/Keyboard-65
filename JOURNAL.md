@@ -58,8 +58,29 @@ After this I started routing each of the columns and made sure that the routs ar
 <br> Final Look <br> <img width="1401" height="466" alt="Screenshot 2026-12-12 205719" src="https://github.com/user-attachments/assets/1f128aeb-677c-4d29-8997-3238ee17c4ae" />
 <br>
 
+## November 29  -   2.25 hour
+###  Routing the LEDS
 
+So I started routing the LEDS I routed them like this <br><img width="1153" height="318" alt="Screenshot 2026-12-12 212816" src="https://github.com/user-attachments/assets/04d31aa7-772b-49a3-a7b5-9932a53db161" />
+<br><img width="990" height="352" alt="Screenshot 2026-12-12 212825" src="https://github.com/user-attachments/assets/3699132a-67cf-4f55-b700-d9fc9b00bf82" />
+<br> then it took a long rout to come from end of top row to front of next row <br><img width="1393" height="187" alt="Screenshot 2026-12-12 213308" src="https://github.com/user-attachments/assets/4681ad77-5ba0-4eaf-b393-2e3bb16c98d2" />
+<br> I had to make some changes onto the pre-exsisting routs as well . Everything was going okay but then there came an issue the order number of the connections weren't right on schematics  <br> <img width="1486" height="543" alt="Screenshot 2026-12-12 214209" src="https://github.com/user-attachments/assets/7ed97ae7-f359-4b12-830d-82e5d73ff836" />
+<br>
 
+## November 29  -   2 hour
+###  Solving the Error 
+So first I solved the connection error of the LEDs on schematics this is the before <br><img width="1486" height="543" alt="Screenshot 2026-12-12 214209" src="https://github.com/user-attachments/assets/cf6d9405-64ea-4918-9049-ae1f82f8e51a" />
+<br> and this is after <br><img width="1478" height="532" alt="Screenshot 2026-12-12 215034" src="https://github.com/user-attachments/assets/d5750171-24a6-4fc4-a543-815806f3acc3" />
+<br> then I had re do the layout for next of the LEDS  <br><img width="1342" height="663" alt="Screenshot 2026-12-12 215302" src="https://github.com/user-attachments/assets/c950b449-2324-4f42-a1cc-21a7c7fcdfce" />
+<br> <img width="1392" height="285" alt="Screenshot 2026-12-12 215451" src="https://github.com/user-attachments/assets/eb28e884-ae6d-4d3b-b231-15f392226d42" />
+ <br>and then at the It solves and this is how it looked <br> <img width="1293" height="347" alt="Screenshot 2026-12-12 220347" src="https://github.com/user-attachments/assets/bde554ba-0318-4ec8-8f90-0cdadf81b488" /><br>
+
+## November 29  -   2.5 hour
+###  Routing the LEDS (after solving the error)
+
+So for the rest 40 leds that were left I started routing them row by row <br><img width="1272" height="235" alt="Screenshot 2026-12-12 220830" src="https://github.com/user-attachments/assets/f1b1b2c7-dec8-49eb-83dd-1c561dca194e" />
+<br> and this is the final look after <br><img width="1275" height="597" alt="Screenshot 2026-12-12 221615" src="https://github.com/user-attachments/assets/d0062fee-f6db-46f6-88fc-8a31ad111f43" />
+<br>
 
 
  <br><br>
