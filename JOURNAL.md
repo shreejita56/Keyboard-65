@@ -22,8 +22,22 @@ So again the symbol and footprint of SK6812MINI-E wasn't there in kicad library 
 
 <br>
 
-## November 27  -   4.25 hour
+## November 27  -   4.75 hour
 ###  PCB layout for the switch and the diodes 
 
 So In PCB Editor I started placing the switch in the order . the switches didn't snap perfectly directly So I had to use multiple sized grid for that and switching between all those grid for each Switch placement then also I made sure that each of the switch has right footprint and then placed all the switch after that I rechecked it and everything was good to go after that I added the respective diodes connected to each of the switch onto there respective position and this is how it looks <br> <img width="1487" height="513" alt="Screenshot 2026-12-12 000921" src="https://github.com/user-attachments/assets/4975cfd8-b71d-414d-9873-7da6c539c7ee" />
 <br>
+
+## November 28  -   3.5 hour
+###  Placed the LEDs / added screen and MCU and made the PCB final Layout
+
+So one by one I started placing the LEDS underneath the switch's . The LEDs need to be placed in a order .So i made sure that I place it accordingly and properly underneath each LED . This is how it looks after I completed the first row <br><img width="1386" height="432" alt="Screenshot 2026-12-12 170501" src="https://github.com/user-attachments/assets/4bc60ae3-da06-42a9-a5a6-1792b28cceaf" />
+<br>after that I continued placing the LEDs  <br> <img width="1305" height="477" alt="Screenshot 2026-12-12 171048" src="https://github.com/user-attachments/assets/821b8b13-8e90-45bd-8008-9bb5d0bb9ba2" />
+<br> While rechecking I got to see that I missed an led in the 16th spot , So I replaced everything and placed the rest of the LEDs asw ell and this is how it looks now after all LEDs have been placed  <br> <img width="1113" height="406" alt="Screenshot 2026-12-12 171949" src="https://github.com/user-attachments/assets/fd3997ce-dd54-4713-a635-0211bc0485dd" /> 
+<br> after that I rechecked everything again and now it was good to go after that I placed the connection holes , Screen and the pico  <br><img width="842" height="417" alt="Screenshot 2026-12-12 172404" src="https://github.com/user-attachments/assets/93cc0442-4645-4cb0-aed9-27cdec46567c" />
+<br> then I added the boundary and text LOGO and this is how it looks  <br> <img width="1157" height="557" alt="Screenshot 2026-12-12 173129" src="https://github.com/user-attachments/assets/7fde2a20-dd71-49c8-99a6-f7666ce61d62" />
+<br> <img width="965" height="481" alt="Screenshot 2026-12-12 173244" src="https://github.com/user-attachments/assets/b659a7d2-dc81-4e2b-8731-5d2e814699b2" />
+ <br>
+
+
+ <br><br>
