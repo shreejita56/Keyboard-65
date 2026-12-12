@@ -37,7 +37,7 @@ So one by one I started placing the LEDS underneath the switch's . The LEDs need
 <br> after that I rechecked everything again and now it was good to go after that I placed the connection holes , Screen and the pico  <br><img width="842" height="417" alt="Screenshot 2026-12-12 172404" src="https://github.com/user-attachments/assets/93cc0442-4645-4cb0-aed9-27cdec46567c" />
 <br> then I added the boundary and text LOGO and this is how it looks  <br> <img width="1157" height="557" alt="Screenshot 2026-12-12 173129" src="https://github.com/user-attachments/assets/7fde2a20-dd71-49c8-99a6-f7666ce61d62" />
 <br> <img width="965" height="481" alt="Screenshot 2026-12-12 173244" src="https://github.com/user-attachments/assets/b659a7d2-dc81-4e2b-8731-5d2e814699b2" />
- <br>
+ <br> Now we will move forward to do the routing 
 
 
  <br><br>
