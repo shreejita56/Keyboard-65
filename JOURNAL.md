@@ -94,8 +94,33 @@ So I start routing the columns onto the MCU . I made sure that the routs are cle
 <br><img width="1383" height="648" alt="Screenshot 2026-12-12 231112" src="https://github.com/user-attachments/assets/fc36d35b-e162-4fa3-8145-f1405d723274" />
 <br>
 
-## November 30  -   2.75 hour
-###  Routing the MCU with every connection 
+## November 30  -  4.2 hour
+###  Finalizing the fillzones , solving all disconnection and DRC the PCB
+So this is how the fillzones were before  <br><img width="975" height="522" alt="Screenshot 2026-12-12 233956" src="https://github.com/user-attachments/assets/3f4b8b9f-fa5a-4bf0-8ec5-8a560a109491" />
+<br><img width="1151" height="567" alt="Screenshot 2026-12-12 235444" src="https://github.com/user-attachments/assets/e991780d-4cd5-4c86-841e-4e091725702e" />
+<br>         
+So I made changes and made the fill zones more continuous <br><img width="1238" height="606" alt="Screenshot 2026-12-12 235433" src="https://github.com/user-attachments/assets/6aa5a91e-d9bb-40f0-9107-a24060ea4b61" />
+<br><img width="1238" height="582" alt="Screenshot 2026-12-12 235819" src="https://github.com/user-attachments/assets/3b685c9d-bd47-4618-9b0c-1f5beec8ba4d" />
+<br>
+
+Now it was time to solve all the disconnections . I started up with the GND disconnections. For this the top layer fillzone was GND  <br><img width="867" height="515" alt="Screenshot 2026-12-14 231942" src="https://github.com/user-attachments/assets/e349a230-2bec-4c2a-aa1b-1f889f8b3189" />
+<br>, So I added a fill zone near each gnd connection of the LED <br><img width="775" height="682" alt="image" src="https://github.com/user-attachments/assets/fa75e4d0-7553-47c3-8cfb-3c470e9f722e" />
+<br> For all 64 connections and this is how the PCB looks now  <br><img width="1470" height="700" alt="Screenshot 2026-12-14 232821" src="https://github.com/user-attachments/assets/c4c42dcc-b06c-430b-987f-0de0b2d33b92" />
+<br>
+
+Then it was time for the  5V power disconnection So I connected each connection to the main rail <br><img width="332" height="476" alt="Screenshot 2026-12-14 232912" src="https://github.com/user-attachments/assets/564a0159-800e-4204-a5df-956fe97cbf59" />
+<br> I did it for all the disconnected island then after that I DRC the board and still there were few disconnections like <br><img width="1406" height="165" alt="Screenshot 2026-12-14 235004" src="https://github.com/user-attachments/assets/50a879b5-6fa9-4615-9a11-496b6d18a706" />
+<br><img width="120" height="616" alt="Screenshot 2026-12-14 235100" src="https://github.com/user-attachments/assets/211ba9ee-2fa4-47f0-8e8e-e46ce31b383b" />
+<br>
+So I solved all of them and then at the END few of the routs were too unclean 
+<br><img width="400" height="365" alt="image" src="https://github.com/user-attachments/assets/76120d9b-574e-45a7-a198-f7a4c52c1b90" />
+<br><img width="431" height="257" alt="image" src="https://github.com/user-attachments/assets/be985f99-4645-4e6b-9478-7e5e7f9090ce" /><br>
+So I made changes upto them and this is the final look 
+<br><img width="1492" height="730" alt="Screenshot 2026-12-15 000027" src="https://github.com/user-attachments/assets/5464d763-e218-4d49-9869-2c6a0fa2a0ba" />
+ <br><img width="1503" height="621" alt="Screenshot 2026-12-15 000058" src="https://github.com/user-attachments/assets/09143175-8af3-4560-a446-f4c8f7b9023a" />
+<br>
 
 
- <br><br>
+
+
+ <br><br> <br><br>
