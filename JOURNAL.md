@@ -94,7 +94,8 @@ So I start routing the columns onto the MCU . I made sure that the routs are cle
 <br><img width="1383" height="648" alt="Screenshot 2026-12-12 231112" src="https://github.com/user-attachments/assets/fc36d35b-e162-4fa3-8145-f1405d723274" />
 <br>
 
-
+## November 30  -   2.75 hour
+###  Routing the MCU with every connection 
 
 
  <br><br>
