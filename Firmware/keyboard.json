@@ -1,0 +1,77 @@
+{
+  "keyboard_name": "Pico65",
+  "manufacturer": "DIY",
+  "maintainer": "DIY",
+  "processor": "RP2040",
+  "bootloader": "rp2040",
+  "usb": {
+    "vid": "0xFEED",
+    "pid": "0x6501",
+    "device_version": "1.0.0"
+  },
+  "matrix_pins": {
+    "rows": [
+      "GP0",
+      "GP1",
+      "GP2",
+      "GP3",
+      "GP4"
+    ],
+    "cols": [
+      "GP5",
+      "GP6",
+      "GP7",
+      "GP8",
+      "GP9",
+      "GP10",
+      "GP11",
+      "GP12",
+      "GP13",
+      "GP14",
+      "GP15",
+      "GP16",
+      "GP17",
+      "GP18",
+      "GP19"
+    ]
+  },
+  "diode_direction": "COL2ROW",
+  "features": {
+    "bootmagic": true,
+    "extrakey": true,
+    "mousekey": true,
+    "nkro": true,
+    "encoder": true,
+    "oled": true,
+    "rgb_matrix": true
+  },
+  "encoder": {
+    "rotary": [
+      {
+        "pin_a": "GP21",
+        "pin_b": "GP22",
+        "resolution": 4
+      }
+    ]
+  },
+  "ws2812": {
+    "pin": "GP20",
+    "driver": "vendor"
+  },
+  "rgb_matrix": {
+    "driver": "ws2812",
+    "led_count": 68,
+    "max_brightness": 120,
+    "animations": {
+      "solid_color": true,
+      "breathing": true,
+      "rainbow_moving_chevron": true,
+      "cycle_left_right": true,
+      "typing_heatmap": true,
+      "solid_reactive_simple": true
+    }
+  },
+  "build": {
+    "lto": true
+  }
+}
