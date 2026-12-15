@@ -200,6 +200,6 @@ So I organized ever important file related to the project and pushed it onto git
  ###  making the firmware  -   4.5  hour
  ###  Finilized everthing and made the readme/BOM -  2.2  hour
  
- 
+ ### Total - 52.65 
 
 <br><br>
