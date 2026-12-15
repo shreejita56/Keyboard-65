@@ -170,6 +170,10 @@ then I made a sketch on the side of the keyboard for giving it a slide  <br><img
 then I polished the CAD, made the edges round and did other things and this is how it looks NOW FINALLY <br><img width="1032" height="502" alt="Screenshot 2026-12-15 124932" src="https://github.com/user-attachments/assets/a1d2b685-7fc7-4ee4-b060-57846fa99da9" />
 <br><img width="958" height="482" alt="Screenshot 2026-12-15 124954" src="https://github.com/user-attachments/assets/68e95a5f-3687-4a9a-ab3d-0a9758b6833c" />
 <br>
+## December 3  -  4.5  hour
+###  making the firmware 
+
+So I built the proper firmware for the Keyboard in QMK which controls all the switches , the rotor encoder , screen and the LEDS <br> <img width="1498" height="742" alt="image" src="https://github.com/user-attachments/assets/0c266129-624d-4fca-a76e-0d57e6fd8abe" /><br>
 
 
 <br><br><br><br><br>
