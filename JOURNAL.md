@@ -1,4 +1,4 @@
-## November 24  -   2.5 hour
+<img width="1085" height="547" alt="Screenshot 2026-12-15 120911" src="https://github.com/user-attachments/assets/6797e00c-8cf2-47e0-bf5a-c0555afefe08" /><img width="505" height="396" alt="Screenshot 2026-12-15 115951" src="https://github.com/user-attachments/assets/a41c2feb-d3b7-4610-bd2a-c0cfbcc396dd" />## November 24  -   2.5 hour
 ###  Doing a bit of research about Keyboard design 
  
 So I started going a bit of research about Keyboard design then after that I finalized 65 % keyboard design layout with per switch led as what I wanted to build  . For the LEDs I choosed  SK6812 MINI-E  as these are meant for keyboard design<br><img width="832" height="472" alt="image" src="https://github.com/user-attachments/assets/6aaee922-3862-496d-9c1b-687c7cfead79" /><br> then for the micro controller I will be using Raspberry Pico as it is compatible with QMK firmware . So the keyboard will look a bit like this <br><img width="1252" height="682" alt="image" src="https://github.com/user-attachments/assets/763e7785-39c5-4e50-96e1-09959d4adb3f" /><br>
@@ -120,7 +120,32 @@ So I made changes upto them and this is the final look
  <br><img width="1503" height="621" alt="Screenshot 2026-12-15 000058" src="https://github.com/user-attachments/assets/09143175-8af3-4560-a446-f4c8f7b9023a" />
 <br>
 
+## December 1  -  3.1 hour
+###  Sketching and making the base CAD 
+
+So First I imported the PCB CAD model onto fusion then sketched it boundaries and connection holes then added a boundary of 7.5 mm  <br><img width="706" height="353" alt="Screenshot 2026-12-15 114122" src="https://github.com/user-attachments/assets/4b8d8fd6-58c7-4237-b9c3-d6f25c1b51f6" />
+<br> then I sketched holes onto the boundary for top and bottom  layer connection. <br><img width="787" height="367" alt="Screenshot 2026-12-15 114652" src="https://github.com/user-attachments/assets/8c3a0c74-34df-493a-a14e-c71fc6f8d658" />
+<br> after that I began making the base CAD via extruding the sketch to bottom for support and then extended the boundaries  <br><img width="830" height="447" alt="Screenshot 2026-12-15 114832" src="https://github.com/user-attachments/assets/0d663f65-cad0-49a6-9f60-8aa2e7eb8d9e" />
+<br>
+
+after that I make a side sketch on the CAD to make a way for the USB -C connection <br><img width="690" height="542" alt="Screenshot 2026-12-15 115034" src="https://github.com/user-attachments/assets/a05874bf-26ef-44bb-8808-ba3e489118c8" /><br>
+
+and after few placement this is how it looks now <br><img width="892" height="430" alt="Screenshot 2026-12-15 115249" src="https://github.com/user-attachments/assets/ef50a4c2-d974-4706-85a6-316afb4bf12e" />
+<br>
+
+## December 1  -  2.75  hour
+###  Adding all the components on the PCB 
+
+So first I downloaded the Rp-pico step from the internet and then I added it onto the PCB <br><img width="815" height="581" alt="Screenshot 2026-12-15 115755" src="https://github.com/user-attachments/assets/af939f4f-de5a-4d78-8e90-c0bcb662edab" />
+<br>
+and same with the Display and rotor encoder  <br><img width="505" height="396" alt="Screenshot 2026-12-15 115951" src="https://github.com/user-attachments/assets/2e630174-9547-483b-ab67-4b0954781d5c" />
+<br><img width="615" height="456" alt="Screenshot 2026-12-15 120324" src="https://github.com/user-attachments/assets/acc0eaa4-a456-4adc-913e-a94c76b4fdcf" /><br>
+
+and then one by one I started placing the Switch onto there respective place this is how it looks after i completed a row  <br><img width="915" height="423" alt="Screenshot 2026-12-15 120532" src="https://github.com/user-attachments/assets/df564743-7a10-4423-ab15-b5d7a7de3c18" />
+<br>
+three rows <br><img width="1085" height="547" alt="Screenshot 2026-12-15 120911" src="https://github.com/user-attachments/assets/5a7c77b5-65f7-42af-9bac-2a91f01c4f62" />
+<br>
+and this is the final look <br><img width="780" height="398" alt="Screenshot 2026-12-15 121645" src="https://github.com/user-attachments/assets/3945f2b3-0ed2-4459-8dd0-c04a96a97f73" />
+<br>
 
 
-
- <br><br> <br><br>
