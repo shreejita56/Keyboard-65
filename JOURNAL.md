@@ -1,4 +1,4 @@
-<img width="1085" height="547" alt="Screenshot 2026-12-15 120911" src="https://github.com/user-attachments/assets/6797e00c-8cf2-47e0-bf5a-c0555afefe08" /><img width="505" height="396" alt="Screenshot 2026-12-15 115951" src="https://github.com/user-attachments/assets/a41c2feb-d3b7-4610-bd2a-c0cfbcc396dd" />## November 24  -   2.5 hour
+<img width="897" height="517" alt="Screenshot 2026-12-15 123016" src="https://github.com/user-attachments/assets/7a76f9f1-1b25-4bab-b65e-1105a491f400" /><img width="1085" height="547" alt="Screenshot 2026-12-15 120911" src="https://github.com/user-attachments/assets/6797e00c-8cf2-47e0-bf5a-c0555afefe08" /><img width="505" height="396" alt="Screenshot 2026-12-15 115951" src="https://github.com/user-attachments/assets/a41c2feb-d3b7-4610-bd2a-c0cfbcc396dd" />## November 24  -   2.5 hour
 ###  Doing a bit of research about Keyboard design 
  
 So I started going a bit of research about Keyboard design then after that I finalized 65 % keyboard design layout with per switch led as what I wanted to build  . For the LEDs I choosed  SK6812 MINI-E  as these are meant for keyboard design<br><img width="832" height="472" alt="image" src="https://github.com/user-attachments/assets/6aaee922-3862-496d-9c1b-687c7cfead79" /><br> then for the micro controller I will be using Raspberry Pico as it is compatible with QMK firmware . So the keyboard will look a bit like this <br><img width="1252" height="682" alt="image" src="https://github.com/user-attachments/assets/763e7785-39c5-4e50-96e1-09959d4adb3f" /><br>
@@ -148,4 +148,28 @@ three rows <br><img width="1085" height="547" alt="Screenshot 2026-12-15 120911"
 and this is the final look <br><img width="780" height="398" alt="Screenshot 2026-12-15 121645" src="https://github.com/user-attachments/assets/3945f2b3-0ed2-4459-8dd0-c04a96a97f73" />
 <br>
 
+## December 2  -  3.1  hour
+###  Making the Sketch for the top layer 
 
+So I designed the sketch for the top layer I had to consider for all of the switches , stabilizers , the boundry and the screen space  . So I designed the top layer sketch and this is how it looks <br><img width="897" height="517" alt="Screenshot 2026-12-15 123016" src="https://github.com/user-attachments/assets/4b8a251d-8788-4e4a-bd89-a8b673e6ff93" />
+<br>
+
+## December 2  -  2.8  hour
+###  making the Top layer and polishing the CAD 
+
+So I first designed the top CAD <br><img width="997" height="482" alt="Screenshot 2026-12-15 123639" src="https://github.com/user-attachments/assets/b5eb5283-0d81-4cad-80e3-a075f6569531" />
+<br><img width="676" height="346" alt="Screenshot 2026-12-15 123503" src="https://github.com/user-attachments/assets/20f113bf-a6fd-41c3-8a25-deabf7f5d38e" />
+<br>
+then I started placing the top assembly <br><img width="520" height="512" alt="Screenshot 2026-12-15 124055" src="https://github.com/user-attachments/assets/9ad5d21a-720e-42d9-9e06-dcb0c5748449" />
+<br>
+then I made a sketch on the side of the keyboard for giving it a slide  <br><img width="673" height="448" alt="Screenshot 2026-12-15 124239" src="https://github.com/user-attachments/assets/17cb1c6f-59be-4a75-a473-8f3a2987b6af" />
+<br> this is how it looks  after making the cut <br><img width="720" height="517" alt="Screenshot 2026-12-15 124302" src="https://github.com/user-attachments/assets/6451a96e-ec08-4da1-ae3f-dd677f2fa290" />
+<br> Final look after proper assembly <br><img width="1057" height="651" alt="Screenshot 2026-12-15 124520" src="https://github.com/user-attachments/assets/f6306bb9-96a5-45a6-9a79-7032d90db4af" />
+<br>
+
+then I polished the CAD, made the edges round and did other things and this is how it looks NOW FINALLY <br><img width="1032" height="502" alt="Screenshot 2026-12-15 124932" src="https://github.com/user-attachments/assets/a1d2b685-7fc7-4ee4-b060-57846fa99da9" />
+<br><img width="958" height="482" alt="Screenshot 2026-12-15 124954" src="https://github.com/user-attachments/assets/68e95a5f-3687-4a9a-ab3d-0a9758b6833c" />
+<br>
+
+
+<br><br><br><br><br>
