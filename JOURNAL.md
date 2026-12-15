@@ -175,5 +175,11 @@ then I polished the CAD, made the edges round and did other things and this is h
 
 So I built the proper firmware for the Keyboard in QMK which controls all the switches , the rotor encoder , screen and the LEDS <br> <img width="1498" height="742" alt="image" src="https://github.com/user-attachments/assets/0c266129-624d-4fca-a76e-0d57e6fd8abe" /><br>
 
+## December 3  -  2.2  hour
+###  Finilized everthing and made the readme/BOM
+So I organized ever important file related to the project and pushed it onto github then I made the BOM.csv and then made the proper readme ya that is it  <br>
+<img width="1858" height="918" alt="image" src="https://github.com/user-attachments/assets/71f720a2-63f6-48a3-9d8b-434f8b55083c" /><br>
+
+
 
 <br><br><br><br><br>
