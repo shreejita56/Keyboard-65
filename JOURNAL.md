@@ -1,4 +1,3 @@
-<img width="897" height="517" alt="Screenshot 2026-12-15 123016" src="https://github.com/user-attachments/assets/7a76f9f1-1b25-4bab-b65e-1105a491f400" /><img width="1085" height="547" alt="Screenshot 2026-12-15 120911" src="https://github.com/user-attachments/assets/6797e00c-8cf2-47e0-bf5a-c0555afefe08" /><img width="505" height="396" alt="Screenshot 2026-12-15 115951" src="https://github.com/user-attachments/assets/a41c2feb-d3b7-4610-bd2a-c0cfbcc396dd" />
 ## November 24  -   2.5 hour
 ###  Doing a bit of research about Keyboard design 
  
