@@ -120,7 +120,7 @@ So I made changes upto them and this is the final look
  <br><img width="1503" height="621" alt="Screenshot 2026-12-15 000058" src="https://github.com/user-attachments/assets/09143175-8af3-4560-a446-f4c8f7b9023a" />
 <br>
 
-## December 1  -  3.1 hour
+## December 14  -  2.1 hour
 ###  Sketching and making the base CAD 
 
 So First I imported the PCB CAD model onto fusion then sketched it boundaries and connection holes then added a boundary of 7.5 mm  <br><img width="706" height="353" alt="Screenshot 2026-12-15 114122" src="https://github.com/user-attachments/assets/4b8d8fd6-58c7-4237-b9c3-d6f25c1b51f6" />
@@ -133,7 +133,7 @@ after that I make a side sketch on the CAD to make a way for the USB -C connecti
 and after few placement this is how it looks now <br><img width="892" height="430" alt="Screenshot 2026-12-15 115249" src="https://github.com/user-attachments/assets/ef50a4c2-d974-4706-85a6-316afb4bf12e" />
 <br>
 
-## December 1  -  2.75  hour
+## December 15  -  1.75  hour
 ###  Adding all the components on the PCB 
 
 So first I downloaded the Rp-pico step from the internet and then I added it onto the PCB <br><img width="815" height="581" alt="Screenshot 2026-12-15 115755" src="https://github.com/user-attachments/assets/af939f4f-de5a-4d78-8e90-c0bcb662edab" />
@@ -148,13 +148,13 @@ three rows <br><img width="1085" height="547" alt="Screenshot 2026-12-15 120911"
 and this is the final look <br><img width="780" height="398" alt="Screenshot 2026-12-15 121645" src="https://github.com/user-attachments/assets/3945f2b3-0ed2-4459-8dd0-c04a96a97f73" />
 <br>
 
-## December 2  -  3.1  hour
+## December 15  -  1.5  hour
 ###  Making the Sketch for the top layer 
 
 So I designed the sketch for the top layer I had to consider for all of the switches , stabilizers , the boundry and the screen space  . So I designed the top layer sketch and this is how it looks <br><img width="897" height="517" alt="Screenshot 2026-12-15 123016" src="https://github.com/user-attachments/assets/4b8a251d-8788-4e4a-bd89-a8b673e6ff93" />
 <br>
 
-## December 2  -  2.8  hour
+## December 15  -  1.7 hour
 ###  making the Top layer and polishing the CAD 
 
 So I first designed the top CAD <br><img width="997" height="482" alt="Screenshot 2026-12-15 123639" src="https://github.com/user-attachments/assets/b5eb5283-0d81-4cad-80e3-a075f6569531" />
@@ -170,12 +170,12 @@ then I made a sketch on the side of the keyboard for giving it a slide  <br><img
 then I polished the CAD, made the edges round and did other things and this is how it looks NOW FINALLY <br><img width="1032" height="502" alt="Screenshot 2026-12-15 124932" src="https://github.com/user-attachments/assets/a1d2b685-7fc7-4ee4-b060-57846fa99da9" />
 <br><img width="958" height="482" alt="Screenshot 2026-12-15 124954" src="https://github.com/user-attachments/assets/68e95a5f-3687-4a9a-ab3d-0a9758b6833c" />
 <br>
-## December 3  -  4.5  hour
+## December 15  -  3.25  hour
 ###  making the firmware 
 
 So I built the proper firmware for the Keyboard in QMK which controls all the switches , the rotor encoder , screen and the LEDS <br> <img width="1498" height="742" alt="image" src="https://github.com/user-attachments/assets/0c266129-624d-4fca-a76e-0d57e6fd8abe" /><br>
 
-## December 3  -  2.2  hour
+## December 15  -  1.8  hour
 ###  Finilized everthing and made the readme/BOM
 So I organized ever important file related to the project and pushed it onto github then I made the BOM.csv and then made the proper readme ya that is it  <br>
 <img width="1858" height="918" alt="image" src="https://github.com/user-attachments/assets/71f720a2-63f6-48a3-9d8b-434f8b55083c" /><br>
