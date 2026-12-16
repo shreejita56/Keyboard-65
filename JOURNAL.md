@@ -1,9 +1,9 @@
-## November 24  -   2.5 hour
+## December 10  -   2.0 hour
 ###  Doing a bit of research about Keyboard design 
  
 So I started going a bit of research about Keyboard design then after that I finalized 65 % keyboard design layout with per switch led as what I wanted to build  . For the LEDs I choosed  SK6812 MINI-E  as these are meant for keyboard design<br><img width="832" height="472" alt="image" src="https://github.com/user-attachments/assets/6aaee922-3862-496d-9c1b-687c7cfead79" /><br> then for the micro controller I will be using Raspberry Pico as it is compatible with QMK firmware . So the keyboard will look a bit like this <br><img width="1252" height="682" alt="image" src="https://github.com/user-attachments/assets/763e7785-39c5-4e50-96e1-09959d4adb3f" /><br>
 
-## November 25  -   4.75 hour
+## December 11  -   4.0 hour
 ###  Making the keyboard Matrix 
 
 So as there was no Hot Swappable Switch footprint available on kicad so I downloaded and added it onto kicad then after for each switch I added diode so that we could prevent ghosting . then I finalized the keys layout after that I started laying the switch out on the schematics. column wise also I started naming  each switch according to there functionality . So one by one I made each column <br><img width="350" height="575" alt="Screenshot 2026-12-11 221052" src="https://github.com/user-attachments/assets/b2aa46e5-0f42-449d-bba7-856ecd67a616" />
@@ -11,7 +11,7 @@ So as there was no Hot Swappable Switch footprint available on kicad so I downlo
 after that I routed the rows and columns and added labels onto then and this is how it looks <br><img width="1363" height="606" alt="Screenshot 2026-12-11 215726" src="https://github.com/user-attachments/assets/343b6b8d-8c1f-47fa-bfe9-b562e43f6170" />
  <br>
 
-## November 26  -   2.75 hour
+## December 11  -   2.25 hour
 ###  Adding the LEDS , Rotor Encoder and the MCU 
 
 So again the symbol and footprint of SK6812MINI-E wasn't there in kicad library so I downloaded it then I Started laying down then in a group of 15  <br><img width="905" height="343" alt="Screenshot 2026-12-11 232812" src="https://github.com/user-attachments/assets/3570f9b3-4595-4fc9-98f5-cfe6989f4553" />
@@ -22,13 +22,13 @@ So again the symbol and footprint of SK6812MINI-E wasn't there in kicad library 
 
 <br>
 
-## November 27  -   4.75 hour
+## December 12 -   3.0 hour
 ###  PCB layout for the switch and the diodes 
 
 So In PCB Editor I started placing the switch in the order . the switches didn't snap perfectly directly So I had to use multiple sized grid for that and switching between all those grid for each Switch placement then also I made sure that each of the switch has right footprint and then placed all the switch after that I rechecked it and everything was good to go after that I added the respective diodes connected to each of the switch onto there respective position and this is how it looks <br> <img width="1487" height="513" alt="Screenshot 2026-12-12 000921" src="https://github.com/user-attachments/assets/4975cfd8-b71d-414d-9873-7da6c539c7ee" />
 <br>
 
-## November 28  -   3.5 hour
+## December 12  -   2.0 hour
 ###  Placed the LEDs / added screen and MCU and made the PCB final Layout
 
 So one by one I started placing the LEDS underneath the switch's . The LEDs need to be placed in a order .So i made sure that I place it accordingly and properly underneath each LED . This is how it looks after I completed the first row <br><img width="1386" height="432" alt="Screenshot 2026-12-12 170501" src="https://github.com/user-attachments/assets/4bc60ae3-da06-42a9-a5a6-1792b28cceaf" />
@@ -39,7 +39,7 @@ So one by one I started placing the LEDS underneath the switch's . The LEDs need
 <br> <img width="965" height="481" alt="Screenshot 2026-12-12 173244" src="https://github.com/user-attachments/assets/b659a7d2-dc81-4e2b-8731-5d2e814699b2" />
  <br> Now we will move forward to do the routing 
 
-## November 28  -   4.5 hour
+## December 12 -   2.25 hour
 ###  routed the diodes,rows and columns 
 
 So I started with routing all the diodes to the switch  <br><img width="412" height="683" alt="Screenshot 2026-12-12 201053" src="https://github.com/user-attachments/assets/eed73971-adb8-4b0a-9580-3ed0231c6ddd" />
@@ -58,7 +58,7 @@ After this I started routing each of the columns and made sure that the routs ar
 <br> Final Look <br> <img width="1401" height="466" alt="Screenshot 2026-12-12 205719" src="https://github.com/user-attachments/assets/1f128aeb-677c-4d29-8997-3238ee17c4ae" />
 <br>
 
-## November 29  -   2.25 hour
+## December 12  -   1.75 hour
 ###  Routing the LEDS
 
 So I started routing the LEDS I routed them like this <br><img width="1153" height="318" alt="Screenshot 2026-12-12 212816" src="https://github.com/user-attachments/assets/04d31aa7-772b-49a3-a7b5-9932a53db161" />
@@ -67,7 +67,7 @@ So I started routing the LEDS I routed them like this <br><img width="1153" heig
 <br> I had to make some changes onto the pre-exsisting routs as well . Everything was going okay but then there came an issue the order number of the connections weren't right on schematics  <br> <img width="1486" height="543" alt="Screenshot 2026-12-12 214209" src="https://github.com/user-attachments/assets/7ed97ae7-f359-4b12-830d-82e5d73ff836" />
 <br>
 
-## November 29  -   2 hour
+## December 12  -   1.5 hour
 ###  Solving the Error 
 So first I solved the connection error of the LEDs on schematics this is the before <br><img width="1486" height="543" alt="Screenshot 2026-12-12 214209" src="https://github.com/user-attachments/assets/cf6d9405-64ea-4918-9049-ae1f82f8e51a" />
 <br> and this is after <br><img width="1478" height="532" alt="Screenshot 2026-12-12 215034" src="https://github.com/user-attachments/assets/d5750171-24a6-4fc4-a543-815806f3acc3" />
@@ -75,14 +75,14 @@ So first I solved the connection error of the LEDs on schematics this is the bef
 <br> <img width="1392" height="285" alt="Screenshot 2026-12-12 215451" src="https://github.com/user-attachments/assets/eb28e884-ae6d-4d3b-b231-15f392226d42" />
  <br>and then at the It solves and this is how it looked <br> <img width="1293" height="347" alt="Screenshot 2026-12-12 220347" src="https://github.com/user-attachments/assets/bde554ba-0318-4ec8-8f90-0cdadf81b488" /><br>
 
-## November 29  -   2.5 hour
+## December 12  -   1.75 hour
 ###  Routing the LEDS (after solving the error)
 
 So for the rest 40 leds that were left I started routing them row by row <br><img width="1272" height="235" alt="Screenshot 2026-12-12 220830" src="https://github.com/user-attachments/assets/f1b1b2c7-dec8-49eb-83dd-1c561dca194e" />
 <br> and this is the final look after <br><img width="1275" height="597" alt="Screenshot 2026-12-12 221615" src="https://github.com/user-attachments/assets/d0062fee-f6db-46f6-88fc-8a31ad111f43" />
 <br>
 
-## November 30  -   2.75 hour
+## December 12  -   1.5 hour
 ###  Routing the MCU with every connection 
 
 So I start routing the columns onto the MCU . I made sure that the routs are clear and compact , so  that I could fit all the rout , So first I routed all the columns for this I had to made many changes onto the preexisting routs  <br><img width="877" height="652" alt="Screenshot 2026-12-12 225702" src="https://github.com/user-attachments/assets/6eaeb194-8827-4f2f-ab0e-1a56c38a69f6" />
@@ -94,7 +94,7 @@ So I start routing the columns onto the MCU . I made sure that the routs are cle
 <br><img width="1383" height="648" alt="Screenshot 2026-12-12 231112" src="https://github.com/user-attachments/assets/fc36d35b-e162-4fa3-8145-f1405d723274" />
 <br>
 
-## November 30  -  4.2 hour
+## December 13  -  2.5 hour
 ###  Finalizing the fillzones , solving all disconnection and DRC the PCB
 So this is how the fillzones were before  <br><img width="975" height="522" alt="Screenshot 2026-12-12 233956" src="https://github.com/user-attachments/assets/3f4b8b9f-fa5a-4bf0-8ec5-8a560a109491" />
 <br><img width="1151" height="567" alt="Screenshot 2026-12-12 235444" src="https://github.com/user-attachments/assets/e991780d-4cd5-4c86-841e-4e091725702e" />
