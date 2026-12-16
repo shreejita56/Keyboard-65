@@ -182,24 +182,24 @@ So I organized ever important file related to the project and pushed it onto git
 
 <br><br>
 
- ### Doing a bit of research about Keyboard design  -   2.5 hour
- ###  Making the keyboard Matrix  -   4.75 hour
- ###  Adding the LEDS , Rotor Encoder and the MCU   -   2.75 hour
- ###  PCB layout for the switch and the diodes  -   4.75 hour
- ###  Placed the LEDs / added screen and MCU and made the PCB final Layout -   3.5 hour
- ###  routed the diodes,rows and columns   -   4.5 hour
- ###  Routing the LEDS -   2.25 hour
- ###  Solving the Error - 2 hour
- ###  Routing the LEDS (after solving the error)  - 2.5 hour
- ###  Routing the MCU with every connection  - 2.75 hour
- ###  Finalizing the fillzones , solving all disconnection and DRC the PCB - 4.2 hour
- ###  Sketching and making the base CAD  - 3.1 hour
- ###  Adding all the components on the PCB  -  2.75  hour
- ###  Making the Sketch for the top layer  -  3.1  hour
- ###  making the Top layer and polishing the CAD  - 2.8  hour
- ###  making the firmware  -   4.5  hour
- ###  Finilized everthing and made the readme/BOM -  2.2  hour
+ ### Doing a bit of research about Keyboard design  -   2.0 hour
+ ###  Making the keyboard Matrix  -   4.0 hour
+ ###  Adding the LEDS , Rotor Encoder and the MCU   -   2.25 hour
+ ###  PCB layout for the switch and the diodes  -   3.0 hour
+ ###  Placed the LEDs / added screen and MCU and made the PCB final Layout -   2 hour
+ ###  routed the diodes,rows and columns   -   2.25 hour
+ ###  Routing the LEDS -   1.75 hour
+ ###  Solving the Error - 1.5 hour
+ ###  Routing the LEDS (after solving the error)  - 1.75 hour
+ ###  Routing the MCU with every connection  - 1.5 hour
+ ###  Finalizing the fillzones , solving all disconnection and DRC the PCB - 2.5 hour
+ ###  Sketching and making the base CAD  - 2.1 hour
+ ###  Adding all the components on the PCB  -  1.75  hour
+ ###  Making the Sketch for the top layer  -  1.5  hour
+ ###  making the Top layer and polishing the CAD  - 1.7  hour
+ ###  making the firmware  -   3.25  hour
+ ###  Finilized everthing and made the readme/BOM -  1.8  hour
  
- ### Total - 52.65 hour 
+ ### Total - 36.6 hour 
 
 <br><br>
