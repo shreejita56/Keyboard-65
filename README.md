@@ -14,7 +14,7 @@ I made a custom compact  65% layout keyboard which has per switch diode for ghos
 
   ## Bill of Materials (BOM)
 
-| Item | Price (₹) | Source |
+| Item | Price ($) | Source |
 |---|---:|---|
 | PCB + Shipping (after coupons) | 40.67 | [JLCPCB](https://jlcpcb.com/) |
 | Raspberry Pi Pico | 3.10 | [iFutureTech](https://ifuturetech.org/product/raspberry-pi-pico/) |
@@ -25,7 +25,7 @@ I made a custom compact  65% layout keyboard which has per switch diode for ghos
 | SK6812MINI-E (64 pieces) | 5.91 | [ET Store](https://www.etstore.in/products/e9974?variant=48993209319675&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E9629hqsww7TLDv88rGDCsC3uNRZATeEaJ1TrZy9KZqHdlK20PrZAldM) |
 | Diodes (70 pieces) | Already Owned | [Indian Hobby Center](https://www.indianhobbycenter.com/products/zener-diode-1n4148?srsltid=AYCX9vLRMlzbnDE-tt1hgoRDYXy5G2wrcWx9ZVJHjGTOhKiaKiyjmwre) |
 | Rotary Encoder | Already Owned | [Robu.in](https://robu.in/product/hongyan-ec11h-7ce15p1zy15f7-rotary-encoder-with-push-button-switch-vertical-plug-in/) |
-| **Total** | **₹81.48** | |
+| **Total** | **81.48 USD** | |
 
 
 ## Schematics
