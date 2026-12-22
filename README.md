@@ -49,6 +49,6 @@ I made a custom compact  65% layout keyboard which has per switch diode for ghos
 I used AI to debug the BOM.csv and the BOM on the readme.
 
 ## Credits 
-I took help/credits from https://github.com/zli117/Pico-Keyboard and made changes onto there PCB . I took  the keyboard switch matrix  (layout+schemtics) from them and other then that I added and made the LEDs matrix , made it's layout , Redesigned the PCB layout, did Routed everything, Debugged the PCB , Designed the CAD and made the firmware .
+I took help/credits from https://github.com/zli117/Pico-Keyboard and made changes onto there PCB . I took  the keyboard switch matrix  (layout+schemtics) from them and other then that I added and made the LEDs matrix , made it's layout , Redesigned the PCB layout, did Routed everything, Debugged the PCB , Designed the CAD and made the firmware . I have also updated it's time on the journal as well .
 
 
