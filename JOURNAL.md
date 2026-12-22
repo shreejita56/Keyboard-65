@@ -146,7 +146,7 @@ three rows <br><img width="1085" height="547" alt="Screenshot 2026-12-15 120911"
 and this is the final look <br><img width="780" height="398" alt="Screenshot 2026-12-15 121645" src="https://github.com/user-attachments/assets/3945f2b3-0ed2-4459-8dd0-c04a96a97f73" />
 <br>
 
-## December 15  -  2.5  hour
+## December 15  -  2.25  hour
 ###  Making the Sketch for the top layer 
 
 So I designed the sketch for the top layer I had to consider for all of the switches , stabilizers , the boundry and the screen space  . So I designed the top layer sketch and this is how it looks <br><img width="897" height="517" alt="Screenshot 2026-12-15 123016" src="https://github.com/user-attachments/assets/4b8a251d-8788-4e4a-bd89-a8b673e6ff93" />
@@ -191,13 +191,13 @@ So I organized ever important file related to the project and pushed it onto git
  ###  Routing the LEDS (after solving the error)  - 1.75 hour
  ###  Routing the MCU with every connection  - 1.5 hour
  ###  Finalizing the fillzones , solving all disconnection and DRC the PCB - 2.5 hour
- ###  Sketching and making the base CAD  - 2.1 hour
+ ###  Sketching and making the base CAD  - 2.5 hour
  ###  Adding all the components on the PCB  -  1.75  hour
- ###  Making the Sketch for the top layer  -  1.5  hour
- ###  making the Top layer and polishing the CAD  - 1.7  hour
+ ###  Making the Sketch for the top layer  -  2.25  hour
+ ###  making the Top layer and polishing the CAD  - 1.75  hour
  ###  making the firmware  -   3.25  hour
  ###  Finilized everthing and made the readme/BOM -  1.8  hour
  
- ### Total - 36.6 hour 
+ ### Total - 32.35 hour 
 
 <br><br>
