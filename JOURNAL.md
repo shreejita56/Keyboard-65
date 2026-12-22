@@ -20,10 +20,10 @@ So again the symbol and footprint of SK6812MINI-E wasn't there in kicad library 
 
 <br>
 
-## December 12 -   3.0 hour
+## December 12 -   0.30 hour
 ###  PCB layout for the switch and the diodes 
 
-So In PCB Editor I started placing the switch in the order . the switches didn't snap perfectly directly So I had to use multiple sized grid for that and switching between all those grid for each Switch placement then also I made sure that each of the switch has right footprint and then placed all the switch after that I rechecked it and everything was good to go after that I added the respective diodes connected to each of the switch onto there respective position and this is how it looks <br> <img width="1487" height="513" alt="Screenshot 2026-12-12 000921" src="https://github.com/user-attachments/assets/4975cfd8-b71d-414d-9873-7da6c539c7ee" />
+Again this thing didn't took me long as most of it was already done but there were some changes that I made onto the schematics , SO I had to change then on the PCB layout as well <br> <img width="1487" height="513" alt="Screenshot 2026-12-12 000921" src="https://github.com/user-attachments/assets/4975cfd8-b71d-414d-9873-7da6c539c7ee" />
 <br>
 
 ## December 12  -   2.0 hour
@@ -37,7 +37,7 @@ So one by one I started placing the LEDS underneath the switch's . The LEDs need
 <br> <img width="965" height="481" alt="Screenshot 2026-12-12 173244" src="https://github.com/user-attachments/assets/b659a7d2-dc81-4e2b-8731-5d2e814699b2" />
  <br> Now we will move forward to do the routing 
 
-## December 12 -   2.25 hour
+## December 12 -   2.75 hour
 ###  routed the diodes,rows and columns 
 
 So I started with routing all the diodes to the switch  <br><img width="412" height="683" alt="Screenshot 2026-12-12 201053" src="https://github.com/user-attachments/assets/eed73971-adb8-4b0a-9580-3ed0231c6ddd" />
@@ -118,7 +118,7 @@ So I made changes upto them and this is the final look
  <br><img width="1503" height="621" alt="Screenshot 2026-12-15 000058" src="https://github.com/user-attachments/assets/09143175-8af3-4560-a446-f4c8f7b9023a" />
 <br>
 
-## December 14  -  2.1 hour
+## December 14  -  2.5 hour
 ###  Sketching and making the base CAD 
 
 So First I imported the PCB CAD model onto fusion then sketched it boundaries and connection holes then added a boundary of 7.5 mm  <br><img width="706" height="353" alt="Screenshot 2026-12-15 114122" src="https://github.com/user-attachments/assets/4b8d8fd6-58c7-4237-b9c3-d6f25c1b51f6" />
@@ -146,13 +146,13 @@ three rows <br><img width="1085" height="547" alt="Screenshot 2026-12-15 120911"
 and this is the final look <br><img width="780" height="398" alt="Screenshot 2026-12-15 121645" src="https://github.com/user-attachments/assets/3945f2b3-0ed2-4459-8dd0-c04a96a97f73" />
 <br>
 
-## December 15  -  1.5  hour
+## December 15  -  2.5  hour
 ###  Making the Sketch for the top layer 
 
 So I designed the sketch for the top layer I had to consider for all of the switches , stabilizers , the boundry and the screen space  . So I designed the top layer sketch and this is how it looks <br><img width="897" height="517" alt="Screenshot 2026-12-15 123016" src="https://github.com/user-attachments/assets/4b8a251d-8788-4e4a-bd89-a8b673e6ff93" />
 <br>
 
-## December 15  -  1.7 hour
+## December 15  -  1.75 hour
 ###  making the Top layer and polishing the CAD 
 
 So I first designed the top CAD <br><img width="997" height="482" alt="Screenshot 2026-12-15 123639" src="https://github.com/user-attachments/assets/b5eb5283-0d81-4cad-80e3-a075f6569531" />
@@ -181,11 +181,11 @@ So I organized ever important file related to the project and pushed it onto git
 <br><br>
 
  ### Doing a bit of research about Keyboard design  -   2.0 hour
- ###  Making the keyboard Matrix  -   4.0 hour
- ###  Adding the LEDS , Rotor Encoder and the MCU   -   2.25 hour
- ###  PCB layout for the switch and the diodes  -   3.0 hour
+ ###  Making the keyboard Matrix  -   0.25 hour
+ ###  Adding the LEDS , Rotor Encoder and the MCU   -   2.75 hour
+ ###  PCB layout for the switch and the diodes  -   0.3 hour
  ###  Placed the LEDs / added screen and MCU and made the PCB final Layout -   2 hour
- ###  routed the diodes,rows and columns   -   2.25 hour
+ ###  routed the diodes,rows and columns   -   2.75 hour
  ###  Routing the LEDS -   1.75 hour
  ###  Solving the Error - 1.5 hour
  ###  Routing the LEDS (after solving the error)  - 1.75 hour
