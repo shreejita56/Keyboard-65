@@ -31,6 +31,7 @@ I made a custom compact  65% layout keyboard which has per switch diode for ghos
 | **Total** | **105.15 USD** | |
 
 
+
 ## Schematics
 <img width="955" height="620" alt="Screenshot 2026-12-11 234013" src="https://github.com/user-attachments/assets/7ab58b04-1744-4b5b-85cb-437b735ec743" />
 
@@ -43,3 +44,11 @@ I made a custom compact  65% layout keyboard which has per switch diode for ghos
 <img width="1032" height="502" alt="Screenshot 2026-12-15 124932" src="https://github.com/user-attachments/assets/61c6f961-3ebf-49fd-9cd8-920ebf0d982c" />
 <img width="958" height="482" alt="Screenshot 2026-12-15 124954" src="https://github.com/user-attachments/assets/7531ea5b-c38e-4c0f-a55d-5b68e2f10889" />
 <img width="765" height="622" alt="Screenshot 2026-12-15 125027" src="https://github.com/user-attachments/assets/27601246-810d-41cb-9cbf-83533e215cf5" />
+
+## AI Declaration 
+I used AI to debug the BOM.csv and the BOM on the readme.
+
+## Credits 
+I took help/credits from https://github.com/zli117/Pico-Keyboard and made changes onto there PCB . I took  the keyboard switch matrix  (layout+schemtics) from them and other then that I added and made the LEDs matrix , made it's layout , Redesigned the PCB layout, did Routed everything, Debugged the PCB , Designed the CAD and made the firmware .
+
+
