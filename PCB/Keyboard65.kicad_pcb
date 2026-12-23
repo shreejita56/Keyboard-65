@@ -7,13 +7,6 @@
 		(legacy_teardrops no)
 	)
 	(paper "A3")
-	(title_block
-		(title "Pico Prototype Keyboard 65%")
-		(date "2022-10-16")
-		(rev "0.5")
-		(comment 1 "CC BY-SA 4.0")
-		(comment 2 "https://github.com/zli117/Pico-Keyboard")
-	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
